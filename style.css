@@ -1,0 +1,151 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+
+.gamename {
+  font-size: 2.5rem;
+  color: #4caf50;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+
+.score {
+  display: flex;
+  gap: 40px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background-color: #2a2a2a;
+  padding: 15px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  margin-bottom: 20px;
+}
+
+#player-score {
+  color: #2196f3; 
+}
+
+#pc-score {
+  color: #f44336; 
+}
+
+
+.moves {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 1.2rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.moves span {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+
+.result {
+  font-size: 1.6rem;
+  font-weight: bold;
+  min-height: 40px;
+  margin-bottom: 40px;
+  color: #ffeb3b;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.buttons button {
+  font-size: 1.2rem;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #333333;
+  color: white;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.buttons button:hover {
+  background-color: #4caf50;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(76, 175, 80, 0.4);
+}
+
+.buttons button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  
+  .gamename {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .score {
+    gap: 20px;
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    width: 80%;
+    justify-content: space-around;
+  }
+
+  .moves {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+  
+  .moves span {
+    font-size: 1.2rem;
+  }
+
+  .result {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    padding: 0 15px;
+    text-align: center;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 15px;
+    width: 85%; 
+  }
+
+  .buttons button {
+    font-size: 1.1rem;
+    padding: 15px;
+    width: 100%; 
+    text-align: center;
+  }
+  
+  .buttons button:hover {
+    transform: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    background-color: #333333;
+  }
+  
+  .buttons button:active {
+    background-color: #4caf50;
+    transform: scale(0.98);
+  }
+}
